@@ -1,0 +1,2 @@
+# -tiraf-sayfas-
+Gelişmiş kod
